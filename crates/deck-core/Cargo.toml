@@ -15,7 +15,7 @@ hmac = "0.13"
 md-5 = "0.11"
 pageant = { version = "0.2", features = ["wmmessage"] }
 ring = "0.17"
-russh-sftp = "3"
+russh-sftp = "4"
 # ring instead of the default aws-lc-rs, which needs NASM to build on Windows
 russh = { version = "0.65", default-features = false, features = ["des", "flate2", "ring", "rsa"] }
 sha1 = "0.11"
